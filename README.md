@@ -1,21 +1,28 @@
-# salesforce-dealership-management-system
-CRM solution for a modern Car Dealership built during the Salesforce Developer Academy (2026). Features custom LWC, Apex logic, and automated sales flows.
-# Salesforce Dealership Management System
-Progetto finale sviluppato durante l'Academy Salesforce Developer (2026) per la gestione completa di una concessionaria automobilistica.
-## 🚗 Business Case
-L'obiettivo del progetto è digitalizzare il processo di vendita e gestione dell'inventario di una concessionaria, migliorando l'efficienza dei consulenti alle vendite e fornendo una visione a 360° del cliente.
-## 🛠️ Technical Stack
-Apex: Implementazione di Trigger e Classi Controller per la gestione delle logiche di business complesse.
-Lightning Web Components (LWC): Interfacce utente personalizzate per la visualizzazione dinamica dell'inventario e la ricerca avanzata dei veicoli.
-SOQL & SOSL: Query ottimizzate per il recupero dei dati.
-Salesforce Flows: Automazione dei processi di approvazione per i preventivi e notifiche automatiche ai clienti.
-Data Model: Configurazione di Oggetti Custom (Veicoli, Test Drive, Contratti) con relazioni Master-Detail e Lookup.
-## ✨ Key Features
-Gestione Inventario: Visualizzazione in tempo reale dello stato dei veicoli (Nuovo/Usato, Disponibile/Prenotato).
-Booking Test Drive: Componente LWC per prenotare appuntamenti direttamente dal record del veicolo.
-Automazione Preventivi: Generazione automatica di un record di vendita alla chiusura positiva di un'opportunità.
-Dashboard Analytics: Report per monitorare le performance di vendita mensili.
-## 🚀 Come Visualizzarlo
-Clona la repository.
-Esegui l'autenticazione sulla tua Salesforce Scratch Org o Sandbox.
-Esegui il deploy dei sorgenti: sf project deploy start.
+# Aura Motors - Salesforce Dealership Management System
+Aura Motors è una soluzione gestionale completa ed elegante per l'ecosistema Salesforce, progettata per coniugare la solidità del database con un'interfaccia utente moderna e reattiva. L'applicazione mira a ottimizzare il ciclo di vendita e la gestione del parco auto in tempo reale attraverso un'integrazione fluida e scalabile.
+
+## 🏗️ Architettura del Progetto
+Struttura Header: Sviluppata in Aura Components per garantire stabilità e coerenza strutturale.
+Operatività e UI: Implementazione di molteplici Lightning Web Components (LWC) per gestire l'interazione dinamica dell'utente.
+Design System: Utilizzo nativo di Salesforce Lightning Design System (SLDS) per un'esperienza d'uso professionale e integrata.
+## 🔧 Caratteristiche Tecniche e Logica di Business
+Showroom Multimediale: Esposizione dei modelli di punta con gestione delle immagini tramite Static Resources.
+Filtraggio Dinamico: Sistema di ricerca avanzata che interroga l'oggetto custom Car__c mediante classi Apex ottimizzate.
+Programmazione OOP: Logica strutturata su principi di programmazione a oggetti (gerarchia tra classi Veicolo e Automobile) per gestire attributi quali prezzo, carburante e trasmissione.
+## 🚀 Key Skills Dimostrate
+Questo progetto funge da prova tangibile delle competenze acquisite durante la Salesforce Developer Academy (2026), in linea con quanto descritto nel profilo professionale:
+Sviluppo Backend (Apex & SOQL).
+Sviluppo Frontend (LWC & Aura).
+Data Modeling & Sicurezza.
+User Experience Design su piattaforma CRM.
+## 💻 Ambiente di Sviluppo e Deploy
+Per la realizzazione e il rilascio del progetto è stato utilizzato un workflow professionale basato su:
+IDE: Visual Studio Code.
+Tooling: Salesforce Extension Pack, utilizzato per la gestione dei metadati, lo sviluppo dei componenti LWC/Aura e il debug del codice Apex.
+CLI: Salesforce CLI integrata per le operazioni di sincronizzazione e deploy tra l'ambiente locale e la Org di sviluppo.
+## 🛠️ Setup e Installazione
+Assicurati di avere installato Visual Studio Code e il Salesforce Extension Pack.
+Clona la repository in locale.
+Apri la cartella del progetto in VS Code.
+Autenticati nella tua Org: premi Ctrl+Shift+P, digita SFDX: Authorize an Org e segui le istruzioni.
+Esegui il deploy dei sorgenti: clicca con il tasto destro sulla cartella force-app e seleziona "SFDX: Deploy Source to Org".
